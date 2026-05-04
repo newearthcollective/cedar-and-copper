@@ -1,0 +1,1463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0F0F0F" />
+
+<title>Cedar &amp; Copper — Cedar Roofing &amp; Copper Work in Bridgeport, CT</title>
+<meta name="description" content="Family-run cedar roofers in Bridgeport, CT. We don't subcontract a single nail. Cedar shake replacement, copper flashing, repair, and inspection across Fairfield County." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          copper: {
+            50:  '#FBF1E8',
+            100: '#F4DCC2',
+            200: '#E9B98A',
+            300: '#DE9558',
+            400: '#D4793A',
+            500: '#C26830',
+            600: '#A65525',
+            700: '#83421C',
+          },
+          ink: {
+            50:  '#F4F4F4',
+            100: '#DEDEDE',
+            200: '#888888',
+            300: '#5A5A5A',
+            400: '#3A3A3A',
+            500: '#2A2A2A',
+            600: '#1F1F1F',
+            700: '#141414',
+            800: '#0F0F0F',
+            900: '#070707',
+          },
+          cream: {
+            50:  '#FBF8F2',
+            100: '#F5F0E8',
+            200: '#EFE6D6',
+            300: '#E4D5BB',
+          },
+        },
+        fontFamily: {
+          display: ['Anton', 'Impact', 'sans-serif'],
+          body:    ['Inter', 'system-ui', 'sans-serif'],
+        },
+        letterSpacing: {
+          tightd:  '-0.025em',
+          tightd2: '-0.035em',
+          wide1:   '0.04em',
+          wide2:   '0.18em',
+        },
+        boxShadow: {
+          card:      '0 1px 2px rgba(0,0,0,0.4), 0 12px 32px -8px rgba(0,0,0,0.5)',
+          'card-cream':'0 1px 2px rgba(31,31,31,0.06), 0 12px 32px -8px rgba(31,31,31,0.14)',
+          'copper-glow': '0 4px 20px -4px rgba(212,121,58,0.5)',
+        },
+      }
+    }
+  }
+</script>
+
+<style>
+  :root {
+    --copper: #D4793A;
+    --copper-deep: #C26830;
+    --ink: #1F1F1F;
+    --ink-deep: #0F0F0F;
+    --cream: #F5F0E8;
+  }
+
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  /* Display — Anton, industrial condensed, single weight */
+  .h-display {
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
+    letter-spacing: -0.005em;
+    line-height: 1.0;
+    text-transform: uppercase;
+  }
+  .h-display-md {
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
+    letter-spacing: 0;
+    line-height: 1.15;
+  }
+  .h-display-sm {
+    font-family: 'Anton', Impact, sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 1.2;
+  }
+
+  /* Numerics — Inter SemiBold with tabular-nums */
+  .num, .phone-display {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 600;
+    font-feature-settings: "tnum", "ss01";
+  }
+
+  /* Eyebrow labels — uppercase wide-tracking sans */
+  .label-eyebrow {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 700;
+    font-size: 0.6875rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  /* Box buttons — rectangular, confident */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    padding: 1rem 1.75rem;
+    background: var(--copper);
+    color: #0F0F0F;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 0.9375rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: background 220ms cubic-bezier(0.2,0.8,0.2,1), transform 220ms cubic-bezier(0.2,0.8,0.2,1);
+    box-shadow: 0 4px 20px -4px rgba(212,121,58,0.5);
+  }
+  .btn-primary:hover { background: #E89456; transform: translateY(-1px); }
+  .btn-primary:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+  .btn-outline-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.625rem;
+    padding: 1rem 1.75rem;
+    border: 1.5px solid rgba(245,240,232,0.35);
+    color: #F5F0E8;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: border-color 220ms, color 220ms, transform 220ms;
+  }
+  .btn-outline-light:hover { border-color: var(--copper); color: var(--copper); transform: translateY(-1px); }
+  .btn-outline-light:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+  .btn-card {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.875rem 1.25rem;
+    background: transparent;
+    border: 1.5px solid rgba(212,121,58,0.5);
+    color: var(--copper);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 0.8125rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    transition: background 220ms, color 220ms, border-color 220ms;
+  }
+  .btn-card:hover { background: var(--copper); color: #0F0F0F; border-color: var(--copper); }
+  .btn-card:focus-visible { outline: 2px solid var(--copper); outline-offset: 2px; }
+
+  /* Architectural copper rule — used as section divider accent */
+  .rule-copper {
+    width: 56px;
+    height: 3px;
+    background: var(--copper);
+    display: block;
+  }
+
+  /* Photo treatment — subtle copper warm overlay on dark sections */
+  .img-treat {
+    position: relative;
+    overflow: hidden;
+    background: var(--ink-deep);
+  }
+  .img-treat::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15,15,15,0.6) 0%, rgba(15,15,15,0.2) 30%, transparent 60%);
+    pointer-events: none;
+  }
+
+  /* Service card hover — squared, dark cards on dark bg */
+  .card-svc {
+    background: #1F1F1F;
+    border: 1px solid rgba(245,240,232,0.06);
+    transition: border-color 220ms, transform 220ms;
+  }
+  .card-svc:hover {
+    border-color: rgba(212,121,58,0.4);
+    transform: translateY(-2px);
+  }
+
+  /* FAQ accordion */
+  details.faq summary { list-style: none; cursor: pointer; }
+  details.faq summary::-webkit-details-marker { display: none; }
+  details.faq[open] .faq-icon { transform: rotate(45deg); }
+  details.faq .faq-body {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  details.faq[open] .faq-body { grid-template-rows: 1fr; }
+  details.faq .faq-body > div { overflow: hidden; }
+
+  /* Selection */
+  ::selection { background: var(--copper); color: #0F0F0F; }
+
+  /* Reviews carousel */
+  .rev-viewport {
+    --card-w: 100%;
+    --gap: 1.25rem;
+    overflow-x: auto;
+    overflow-y: visible;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .rev-viewport::-webkit-scrollbar { display: none; }
+
+  .rev-track {
+    display: flex;
+    gap: var(--gap);
+    padding-inline: max(1.25rem, calc((100% - var(--card-w)) / 2));
+    padding-block: 2rem;
+  }
+
+  .rev-card {
+    flex: 0 0 var(--card-w);
+    scroll-snap-align: center;
+    transition: transform 360ms cubic-bezier(0.2,0.8,0.2,1), opacity 360ms, border-color 360ms;
+    opacity: 0.5;
+    transform: scale(0.92);
+    border-top: 3px solid transparent;
+    will-change: transform, opacity;
+  }
+  .rev-card.is-active {
+    opacity: 1;
+    transform: scale(1.04);
+    border-top-color: var(--copper);
+  }
+
+  @media (min-width: 768px) {
+    .rev-viewport { --card-w: 420px; --gap: 1.5rem; }
+  }
+  @media (min-width: 1024px) {
+    .rev-viewport { --card-w: 380px; --gap: 1.5rem; }
+  }
+  @media (min-width: 1280px) {
+    .rev-viewport { --card-w: 420px; --gap: 1.75rem; }
+  }
+
+  .rev-nav {
+    width: 44px; height: 44px;
+    display: grid; place-items: center;
+    border: 1.5px solid rgba(212,121,58,0.4);
+    border-radius: 2px;
+    color: var(--copper);
+    background: transparent;
+    cursor: pointer;
+    transition: background 220ms, color 220ms, border-color 220ms, opacity 220ms;
+  }
+  .rev-nav:hover:not(:disabled) {
+    background: var(--copper);
+    color: var(--ink-deep);
+    border-color: var(--copper);
+  }
+  .rev-nav:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+  .rev-nav:disabled { opacity: 0.25; cursor: not-allowed; }
+
+  .rev-dot {
+    width: 8px; height: 8px;
+    border-radius: 999px;
+    background: rgba(245,240,232,0.2);
+    transition: background 220ms, transform 220ms, width 220ms;
+    cursor: pointer;
+    border: 0;
+    padding: 0;
+  }
+  .rev-dot:hover { background: rgba(245,240,232,0.45); }
+  .rev-dot.is-active { background: var(--copper); width: 24px; }
+  .rev-dot:focus-visible { outline: 2px solid var(--copper); outline-offset: 3px; }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, ::before, ::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+    .btn-primary:hover, .btn-outline-light:hover, .card-svc:hover { transform: none; }
+    .rev-viewport { overflow-x: visible; scroll-snap-type: none; }
+    .rev-track { flex-wrap: wrap; padding: 0; gap: 1.25rem; }
+    .rev-card { flex: 0 0 100% !important; transform: none !important; opacity: 1 !important; border-top-color: transparent !important; }
+  }
+  @media (prefers-reduced-motion: reduce) and (min-width: 768px) {
+    .rev-card { flex: 0 0 calc(50% - 0.625rem) !important; }
+  }
+  @media (prefers-reduced-motion: reduce) and (min-width: 1024px) {
+    .rev-card { flex: 0 0 calc(33.333% - 0.834rem) !important; }
+  }
+
+  @media print { .no-print { display: none !important; } }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "name": "Cedar & Copper",
+  "image": "brand_assets/Cedar-Copper-Logo-Transparent.png",
+  "telephone": "+12035510505",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "592 Ogden St",
+    "addressLocality": "Bridgeport",
+    "addressRegion": "CT",
+    "postalCode": "06608",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 41.1912582,
+    "longitude": -73.1780943
+  },
+  "areaServed": ["Bridgeport", "Fairfield", "Stratford", "Trumbull", "Easton", "Monroe", "Shelton", "Milford"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "12"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Deborah Hines" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Very happy I went with this company. Called 6 other contractors, & all mentioned that they subbed out the job. Gerson & his crew, all family, took on the project! All in house! Very pleased."
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Karina Carrillo" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "LOVE THEIR WORK ! Excellent work ! definitely recommend these guys! Very professional and know what they are doing! YOU WONT BE DISAPPOINTED! I will be contracting them again and again for future repairs ! THANK YOU GERSON!"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Vega 47" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Had my cedar roof replaced. Very happy with the way it turned out. Couldn't be any happier with the overall experience and outcome."
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Lindsey Flores" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Great experience getting our cedar roof replaced. Smooth process and the final result looks incredible."
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Christine Perate" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "The owner was courteous and explained everything that was to be done on my roof. The company arrived on time the next day and did an excellent job on removing the organic material from my roof. They cleaned all the moss up around the house that was scraped off my roof . I would recommend this company to family and friends . Chris P"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Maia Wohlert" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "Gerson and his team did an incredible job fixing my grandmothers leaky gazebo. Communication was fast and reliable, I highly recommend hiring them and would work with him again in the future! The gazebo has never looked better. Thank you!"
+    },
+    {
+      "@type": "Review",
+      "author": { "@type": "Person", "name": "Alex Lototskyy" },
+      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
+      "reviewBody": "We had a leaking roof in a sunroom. It was fixed withing few hours and no issues after recent heavy rains. Great company - fast, efficient, and friendly."
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="bg-ink-800 text-cream-100 antialiased">
+
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:bg-copper-500 focus:text-ink-800 focus:px-4 focus:py-2 focus:rounded-sm focus:font-bold">Skip to content</a>
+
+<!-- TOPBAR -->
+<header class="no-print sticky top-0 z-50 bg-ink-800/95 backdrop-blur-md border-b border-cream-100/10">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10 h-[76px] flex items-center justify-between gap-6">
+    <a href="#" aria-label="Cedar & Copper home" class="flex items-center group">
+      <img src="brand_assets/Cedar-Copper-Logo-Transparent.png" alt="Cedar &amp; Copper" class="h-12 w-auto bg-cream-100 rounded-sm p-1.5" />
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8 text-[13px] font-semibold tracking-wide1 text-cream-100/80" style="letter-spacing:0.02em" aria-label="Main">
+      <a href="#services" class="hover:text-copper-400 transition-colors duration-200">Services</a>
+      <a href="#about" class="hover:text-copper-400 transition-colors duration-200">About</a>
+      <a href="#work" class="hover:text-copper-400 transition-colors duration-200">Recent Work</a>
+      <a href="#reviews" class="hover:text-copper-400 transition-colors duration-200">Reviews</a>
+      <a href="#service-area" class="hover:text-copper-400 transition-colors duration-200">Service Area</a>
+      <a href="#faq" class="hover:text-copper-400 transition-colors duration-200">FAQ</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <a href="tel:+12035510505" aria-label="Call (203) 551-0505" class="sm:hidden grid place-items-center w-10 h-10 rounded-full border-2 border-cream-100 text-cream-100 hover:border-copper-400 hover:text-copper-400 transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper-400">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      </a>
+      <a href="tel:+12035510505" class="hidden sm:flex items-center gap-2.5 group">
+        <span class="grid place-items-center w-9 h-9 rounded-sm bg-copper-500 text-ink-800 group-hover:bg-copper-400 transition-colors duration-200">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+        </span>
+        <span class="phone-display text-cream-100 text-[15px] hidden md:inline group-hover:text-copper-400 transition-colors duration-200">(203) 551-0505</span>
+      </a>
+      <a href="#estimate-form" class="btn-primary" style="padding: 0.75rem 1.25rem; font-size: 0.8125rem;">
+        Free Estimate
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO — full-bleed dark, photo background, headline left + form right -->
+<section class="relative bg-ink-800 text-cream-100 overflow-hidden">
+  <div class="absolute inset-0 -z-0">
+    <img src="brand_assets/photos/002_2025-12-15.webp" alt="" class="w-full h-full object-cover opacity-65" />
+    <div class="absolute inset-0 bg-gradient-to-r from-ink-800 via-ink-800/85 to-ink-800/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-ink-800/90 via-ink-800/20 to-transparent"></div>
+  </div>
+
+  <div class="relative max-w-[1320px] mx-auto px-5 lg:px-10 pt-16 pb-20 lg:pt-24 lg:pb-28">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+      <!-- LEFT — Headline + supporting copy + secondary phone CTA -->
+      <div class="lg:col-span-7">
+        <div class="flex items-center gap-3 mb-7">
+          <span class="rule-copper"></span>
+          <span class="label-eyebrow text-copper-400">Cedar Roofing &amp; Copper Work · Bridgeport, CT</span>
+        </div>
+
+        <h1 class="h-display text-cream-100 text-[52px] sm:text-[68px] lg:text-[84px] xl:text-[96px] mb-7">
+          Cedar roofs built<br />
+          to last a generation.
+        </h1>
+
+        <p class="text-cream-100/85 text-[18px] lg:text-[20px] leading-[1.55] max-w-[580px] mb-9">
+          Family-run, fully in-house. We don't subcontract a single nail. Cedar shake replacement, copper flashing, and roof repair across Fairfield County, Connecticut.
+        </p>
+
+        <!-- Inline trust micro-row -->
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-3 mb-9">
+          <div class="flex items-center gap-2">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="text-cream-100/85 text-[13.5px]"><span class="num text-cream-100">5.0</span> · <span class="num text-cream-100">12</span> verified Google reviews</span>
+          </div>
+          <span class="hidden sm:block w-px h-4 bg-cream-100/20"></span>
+          <span class="text-cream-100/85 text-[13.5px] font-semibold">Family-owned · Crew is all in-house</span>
+        </div>
+
+        <!-- Secondary phone CTA -->
+        <div class="pt-7 border-t border-cream-100/15 max-w-[460px]">
+          <p class="label-eyebrow text-cream-100/55 mb-3">Or Call Directly</p>
+          <a href="tel:+12035510505" class="inline-flex items-center gap-3 group">
+            <span class="grid place-items-center w-12 h-12 rounded-sm bg-copper-500 text-ink-800">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            </span>
+            <span class="phone-display text-cream-100 text-[26px] group-hover:text-copper-400 transition-colors duration-200">(203) 551-0505</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT — Free Estimate form -->
+      <div class="lg:col-span-5">
+        <form id="estimate-form" action="" method="post" class="bg-cream-100 text-ink-600 p-6 lg:p-8 rounded-sm shadow-card-cream relative" aria-label="Free estimate form">
+          <!-- Copper top accent strip -->
+          <div class="absolute top-0 left-0 right-0 h-[3px] bg-copper-500"></div>
+
+          <!-- Honeypot -->
+          <div class="absolute -left-[9999px]" aria-hidden="true">
+            <label>Don't fill this in
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+            </label>
+          </div>
+
+          <div class="mb-6">
+            <div class="label-eyebrow text-copper-500 mb-2">Free Estimate</div>
+            <h2 class="h-display-md text-ink-600 text-[28px] lg:text-[34px] mb-2">Get your quote.</h2>
+            <p class="text-ink-400 text-[13.5px] leading-[1.55]">Reply within 1 business day. No high-pressure sales call.</p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mb-3">
+            <div>
+              <label for="name" class="block label-eyebrow text-ink-400 mb-1.5">Name <span class="text-copper-500">*</span></label>
+              <input id="name" name="name" type="text" required autocomplete="name" class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] placeholder:text-ink-300 focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label for="phone" class="block label-eyebrow text-ink-400 mb-1.5">Phone <span class="text-copper-500">*</span></label>
+              <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] placeholder:text-ink-300 focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200" placeholder="(203) 555-0123" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 mb-3">
+            <div>
+              <label for="email" class="block label-eyebrow text-ink-400 mb-1.5">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] placeholder:text-ink-300 focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200" placeholder="jane@example.com" />
+            </div>
+            <div>
+              <label for="zip" class="block label-eyebrow text-ink-400 mb-1.5">ZIP <span class="text-copper-500">*</span></label>
+              <input id="zip" name="zip" type="text" required autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] placeholder:text-ink-300 focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200" placeholder="06608" />
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="service" class="block label-eyebrow text-ink-400 mb-1.5">What Do You Need? <span class="text-copper-500">*</span></label>
+            <select id="service" name="service" required class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200">
+              <option value="">Choose one...</option>
+              <option value="cedar-replacement">Cedar roof replacement</option>
+              <option value="copper">Copper flashing or copper roofing</option>
+              <option value="repair">Roof repair or leak fix</option>
+              <option value="inspection">Roof inspection</option>
+              <option value="moss-removal">Moss / debris removal &amp; treatment</option>
+              <option value="specialty">Specialty (gazebo, sunroom, dormer)</option>
+              <option value="siding">Cedar siding</option>
+              <option value="not-sure">Not sure — need advice</option>
+            </select>
+          </div>
+
+          <div class="mb-5">
+            <label for="notes" class="block label-eyebrow text-ink-400 mb-1.5">Anything Else?</label>
+            <textarea id="notes" name="notes" rows="2" class="w-full px-3.5 py-3 rounded-sm border border-ink-600/15 bg-white text-ink-600 text-[14.5px] placeholder:text-ink-300 focus:border-copper-500 focus:outline-none focus:ring-2 focus:ring-copper-500/30 transition-colors duration-200 resize-y" placeholder="Age of the roof, what you're seeing, when you'd like it done..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary w-full" style="padding: 1rem 1.5rem;">
+            Get My Free Estimate
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+
+          <p class="mt-3 text-[12px] text-center text-ink-300">
+            No spam. No pressure. Reply within 1 business day.
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST RIBBON — 4 tiles, every tile has a numeric/code anchor -->
+<section aria-label="Trust signals" class="bg-ink-700 border-y border-cream-100/8">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10 py-8 lg:py-10">
+    <ul class="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-7 lg:divide-x lg:divide-cream-100/10">
+      <!-- 1. Social proof — rating + review count combined -->
+      <li class="lg:pl-8 lg:first:pl-0">
+        <div class="flex items-center gap-2.5 mb-1.5">
+          <span class="flex" aria-label="5 out of 5 stars">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </span>
+          <span class="num text-cream-100 text-[26px] font-bold leading-none">5.0</span>
+        </div>
+        <div class="label-eyebrow text-cream-100/55"><span class="num">12</span> Verified Google Reviews</div>
+      </li>
+
+      <!-- 2. No subs — gives the differentiator numeric weight -->
+      <li class="lg:pl-8">
+        <div class="flex items-baseline gap-2.5 mb-1.5">
+          <span class="num text-copper-400 text-[32px] font-bold leading-none">0</span>
+          <span class="text-cream-100 text-[15px] font-bold leading-tight">Subs</span>
+        </div>
+        <div class="label-eyebrow text-cream-100/55">All In-House, All Family</div>
+      </li>
+
+      <!-- 3. Credentials — credential code as the anchor -->
+      <li class="lg:pl-8">
+        <div class="text-cream-100 text-[24px] font-bold leading-none mb-1.5" style="letter-spacing:0.04em">CT HIC</div>
+        <div class="label-eyebrow text-cream-100/55">Licensed &amp; Insured · Proof On Request</div>
+      </li>
+
+      <!-- 4. Geography — county name as the anchor, town count in eyebrow -->
+      <li class="lg:pl-8">
+        <div class="h-display-sm text-cream-100 text-[26px] mb-1.5" style="letter-spacing:0.01em">FAIRFIELD COUNTY</div>
+        <div class="label-eyebrow text-cream-100/55">Bridgeport · <span class="num">8</span> Towns Served</div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- SERVICES — dark section, equal-card grid, photos, box CTA -->
+<section id="services" class="bg-ink-800 py-24 lg:py-32">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+
+    <div class="max-w-[760px] mb-16 lg:mb-20">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="rule-copper"></span>
+        <span class="label-eyebrow text-copper-400">What We Do</span>
+      </div>
+      <h2 class="h-display text-cream-100 text-[44px] lg:text-[68px] mb-7">
+        Cedar &amp; copper, end to end.
+      </h2>
+      <p class="text-cream-100/70 text-[17px] lg:text-[18px] leading-[1.65] max-w-[600px]">
+        Every job runs through Gerson and the crew. The same hands that estimated your roof are the ones laying the shakes and soldering the flashing. No exceptions.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+      <!-- 1. Cedar Replacement -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/050_2025-12-15.webp" alt="Curved cedar shake eyebrow detail mid-installation, blonde wood shingles" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Cedar Roof Replacement</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            Hand-laid cedar shakes for full replacements and re-roofs. Curved eyebrow eaves, dormers, and architectural shapes are our wheelhouse.
+          </p>
+          <a href="#estimate-form" class="btn-card">Get a Quote</a>
+        </div>
+      </article>
+
+      <!-- 2. Copper Flashing -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/150_2024-03-15.webp" alt="Hand-soldered copper flashing joint integrated with cedar siding" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Copper Flashing &amp; Valleys</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            Soldered copper joints, valleys, and step flashing. Built to outlast the roof itself — and to develop a beautiful patina along the way.
+          </p>
+          <a href="#estimate-form" class="btn-card">Get a Quote</a>
+        </div>
+      </article>
+
+      <!-- 3. Roof Repair -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/100_2025-12-15.webp" alt="Cedar shake roof under repair on a Connecticut residential home" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Roof Repair</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            Leaks, storm damage, missing shakes, failed flashing. Most repairs are in-and-out the same week. Same-day callback on storm work.
+          </p>
+          <a href="#estimate-form" class="btn-card">Get a Quote</a>
+        </div>
+      </article>
+
+      <!-- 4. Inspection -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/220_2023-07-15.webp" alt="Aerial view of an aged cedar shake roof on an upscale Connecticut home" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Roof Inspection</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            We come out, walk the roof, and send you a photo report. You'll know exactly what's going on up there — and what (if anything) needs doing.
+          </p>
+          <a href="#estimate-form" class="btn-card">Book Inspection</a>
+        </div>
+      </article>
+
+      <!-- 5. Moss Removal -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/180_2023-11-15.webp" alt="Cedar roof during organic material and moss removal" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Moss &amp; Debris Removal</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            Hand-scraped, cleaned, and treated. Cedar lasts decades when it's kept clean — most "old roofs" just need maintenance, not replacement.
+          </p>
+          <a href="#estimate-form" class="btn-card">Get a Quote</a>
+        </div>
+      </article>
+
+      <!-- 6. Specialty/Siding -->
+      <article class="card-svc rounded-sm overflow-hidden flex flex-col">
+        <div class="img-treat aspect-[5/4]">
+          <img src="brand_assets/photos/130_2025-12-15.webp" alt="Cedar siding installation with copper detailing on a Connecticut home" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+        <div class="p-7 lg:p-8 flex-1 flex flex-col">
+          <h3 class="h-display-sm text-cream-100 text-[26px] mb-3">Cedar Siding</h3>
+          <p class="text-cream-100/65 text-[14.5px] leading-[1.6] mb-7 flex-1">
+            Cedar siding for full elevations, dormers, and architectural features. We also handle the unusual shapes — gazebos, sunrooms, eyebrow eaves — that most roofers won't quote.
+          </p>
+          <a href="#estimate-form" class="btn-card">Get a Quote</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS — manual carousel, 3 visible (1 on mobile), center is prominent -->
+<section id="reviews" class="bg-ink-700 py-24 lg:py-32 border-t border-cream-100/8 overflow-hidden">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+
+    <!-- Header + nav buttons -->
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-10 lg:mb-12">
+      <div class="max-w-[760px]">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="rule-copper"></span>
+          <span class="label-eyebrow text-copper-400">What Customers Say</span>
+        </div>
+        <h2 class="h-display text-cream-100 text-[44px] lg:text-[68px] mb-6">
+          <span class="num text-copper-400">5.0</span> stars from <span class="num">12</span> verified reviews.
+        </h2>
+        <p class="text-cream-100/70 text-[17px] leading-[1.65]">
+          Real Google reviews from real customers.
+        </p>
+      </div>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <button id="rev-prev" class="rev-nav" aria-label="Previous review" aria-controls="rev-viewport">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        </button>
+        <button id="rev-next" class="rev-nav" aria-label="Next review" aria-controls="rev-viewport">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Carousel viewport -->
+    <div id="rev-viewport" class="rev-viewport" aria-roledescription="carousel" aria-label="Customer reviews">
+      <ul class="rev-track list-none m-0">
+
+        <!-- 0. Karina Carrillo -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="0" aria-roledescription="slide" aria-label="Review 1 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "Excellent work. Very professional and know what they are doing. I will be contracting them again and again for future repairs!"
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">KC</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Karina Carrillo</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">4 months ago</div>
+            </div>
+          </footer>
+        </li>
+
+        <!-- 1. Deborah Hines (anchor — initial center) -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="1" aria-roledescription="slide" aria-label="Review 2 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "Very happy I went with this company. Called 6 other contractors, &amp; all mentioned that they subbed out the job. Gerson &amp; his crew, all family, took on the project! All in house! Very pleased."
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">DH</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Deborah Hines</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">4 months ago · 2 reviews</div>
+            </div>
+          </footer>
+        </li>
+
+        <!-- 2. Maia Wohlert -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="2" aria-roledescription="slide" aria-label="Review 3 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "Gerson and his team did an incredible job fixing my grandmothers leaky gazebo. Communication was fast and reliable, I highly recommend hiring them and would work with him again in the future! The gazebo has never looked better."
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">MW</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Maia Wohlert</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">2 years ago</div>
+            </div>
+          </footer>
+        </li>
+
+        <!-- 3. Christine Perate -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="3" aria-roledescription="slide" aria-label="Review 4 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "The owner was courteous and explained everything that was to be done on my roof. The company arrived on time the next day and did an excellent job on removing the organic material from my roof. They cleaned all the moss up around the house that was scraped off my roof. I would recommend this company to family and friends."
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">CP</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Christine Perate</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">a year ago</div>
+            </div>
+          </footer>
+        </li>
+
+        <!-- 4. Alex Lototskyy -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="4" aria-roledescription="slide" aria-label="Review 5 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "We had a leaking roof in a sunroom. It was fixed withing few hours and no issues after recent heavy rains. Great company — fast, efficient, and friendly."
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">AL</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Alex Lototskyy</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">2 years ago</div>
+            </div>
+          </footer>
+        </li>
+
+        <!-- 5. Lindsey Flores -->
+        <li class="rev-card bg-ink-600 rounded-sm p-7 lg:p-8 flex flex-col" data-idx="5" aria-roledescription="slide" aria-label="Review 6 of 6">
+          <div class="flex items-center gap-2 mb-5">
+            <span class="flex" aria-label="5 out of 5 stars">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="#D4793A" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </span>
+            <span class="label-eyebrow text-cream-100/45 ml-2">Verified Google</span>
+          </div>
+          <blockquote class="text-cream-100/90 text-[15.5px] leading-[1.6] mb-6 flex-1">
+            "Great experience getting our cedar roof replaced. Smooth process and the final result looks incredible."
+          </blockquote>
+          <footer class="flex items-center gap-3 pt-5 border-t border-cream-100/10">
+            <div class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800 font-bold text-[13px] shrink-0">LF</div>
+            <div class="text-[13px] leading-tight">
+              <div class="text-cream-100 font-bold">Lindsey Flores</div>
+              <div class="text-cream-100/45 text-[12px] mt-0.5">4 months ago</div>
+            </div>
+          </footer>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- Dots + CTA -->
+    <div class="flex flex-col items-center gap-7 mt-8 lg:mt-10">
+      <div id="rev-dots" class="flex items-center gap-2.5" role="tablist" aria-label="Review slide indicators">
+        <button class="rev-dot" data-go="0" aria-label="Show review 1"></button>
+        <button class="rev-dot" data-go="1" aria-label="Show review 2"></button>
+        <button class="rev-dot" data-go="2" aria-label="Show review 3"></button>
+        <button class="rev-dot" data-go="3" aria-label="Show review 4"></button>
+        <button class="rev-dot" data-go="4" aria-label="Show review 5"></button>
+        <button class="rev-dot" data-go="5" aria-label="Show review 6"></button>
+      </div>
+
+      <a href="https://www.google.com/maps?cid=8822460459070116005" target="_blank" rel="noopener" class="btn-outline-light" style="padding: 0.85rem 1.5rem; font-size: 0.8125rem;">
+        Read Every Review on Google
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT — CREAM punctuation, photo + crew copy + anchor quote -->
+<section id="about" class="bg-cream-100 text-ink-600 py-24 lg:py-32">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+      <div class="lg:col-span-5 order-2 lg:order-1">
+        <div class="aspect-[4/5] overflow-hidden rounded-sm">
+          <img src="brand_assets/photos/060_2025-12-15.webp" alt="Cedar &amp; Copper crew installing cedar shakes on a Connecticut residential roof" class="w-full h-full object-cover" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 order-1 lg:order-2">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="rule-copper"></span>
+          <span class="label-eyebrow text-copper-500">Meet the company</span>
+        </div>
+        <h2 class="h-display text-ink-600 text-[44px] lg:text-[68px] mb-7">
+          Run by Gerson.<br />
+          Built by his crew.
+        </h2>
+        <div class="space-y-5 text-ink-400 text-[17px] leading-[1.7] max-w-[640px]">
+          <p>
+            Cedar &amp; Copper is a family operation. When you call, you get Gerson — not a call center, not a salesman in another state. When the crew shows up, it's the same crew every time, and every nail is theirs.
+          </p>
+          <p>
+            We don't subcontract. Not the cedar work, not the copper, not the cleanup. That's the whole reason most of our customers came to us in the first place.
+          </p>
+        </div>
+
+        <div class="mt-10 pt-8 border-t-2 border-copper-500/40 max-w-[680px]">
+          <blockquote class="h-display-sm text-ink-600 text-[22px] lg:text-[26px] leading-[1.35] mb-4" style="font-weight:500">
+            "Called 6 other contractors, &amp; all mentioned that they subbed out the job. Gerson &amp; his crew, all family, took on the project! All in house!"
+          </blockquote>
+          <footer class="flex items-center gap-3 text-[13px]">
+            <span class="grid place-items-center w-9 h-9 rounded-sm bg-copper-500 text-ink-800 font-bold">DH</span>
+            <div>
+              <div class="text-ink-600 font-bold">Deborah Hines</div>
+              <div class="text-ink-400 text-[12px]">Verified Google review · 4 months ago</div>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS — dark, horizontal step flow with copper rule connectors -->
+<section class="bg-ink-800 py-24 lg:py-32">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+
+    <div class="max-w-[760px] mb-16 lg:mb-20">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="rule-copper"></span>
+        <span class="label-eyebrow text-copper-400">How It Goes</span>
+      </div>
+      <h2 class="h-display text-cream-100 text-[44px] lg:text-[68px] mb-7">
+        Four steps. No surprises.
+      </h2>
+    </div>
+
+    <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+      <li class="relative">
+        <div class="num text-copper-400 text-[14px] font-bold tracking-wide2 mb-5">STEP 01</div>
+        <div class="absolute top-[7px] left-[80px] right-0 h-px bg-cream-100/15 hidden lg:block"></div>
+        <h3 class="h-display-sm text-cream-100 text-[24px] mb-3">Inspect</h3>
+        <p class="text-cream-100/65 text-[14.5px] leading-[1.65]">
+          We come out, look at the roof, and tell you what it actually needs. No "mystery line items" later.
+        </p>
+      </li>
+      <li class="relative">
+        <div class="num text-copper-400 text-[14px] font-bold tracking-wide2 mb-5">STEP 02</div>
+        <div class="absolute top-[7px] left-[80px] right-0 h-px bg-cream-100/15 hidden lg:block"></div>
+        <h3 class="h-display-sm text-cream-100 text-[24px] mb-3">Quote</h3>
+        <p class="text-cream-100/65 text-[14.5px] leading-[1.65]">
+          A detailed quote with every line itemized. You know what you're paying for and what you're not.
+        </p>
+      </li>
+      <li class="relative">
+        <div class="num text-copper-400 text-[14px] font-bold tracking-wide2 mb-5">STEP 03</div>
+        <div class="absolute top-[7px] left-[80px] right-0 h-px bg-cream-100/15 hidden lg:block"></div>
+        <h3 class="h-display-sm text-cream-100 text-[24px] mb-3">Build</h3>
+        <p class="text-cream-100/65 text-[14.5px] leading-[1.65]">
+          Our crew, our materials, our standards. Same faces from estimate to final nail.
+        </p>
+      </li>
+      <li class="relative">
+        <div class="num text-copper-400 text-[14px] font-bold tracking-wide2 mb-5">STEP 04</div>
+        <h3 class="h-display-sm text-cream-100 text-[24px] mb-3">Walk Through</h3>
+        <p class="text-cream-100/65 text-[14.5px] leading-[1.65]">
+          We walk the property with you when we're done. No nails in the driveway, no debris in the gutters.
+        </p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- RECENT WORK — dark, dense gallery, 1 large + 8 smalls -->
+<section id="work" class="bg-ink-700 py-24 lg:py-32 border-t border-cream-100/8">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-14 lg:mb-16">
+      <div class="max-w-[680px]">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="rule-copper"></span>
+          <span class="label-eyebrow text-copper-400">Recent Work</span>
+        </div>
+        <h2 class="h-display text-cream-100 text-[44px] lg:text-[68px] mb-6">
+          A few from the last hundred jobs.
+        </h2>
+        <p class="text-cream-100/70 text-[17px] leading-[1.65]">
+          Cedar shake replacements, copper flashing, eyebrow eaves, gazebos, and the occasional 100-year-old roof brought back from the dead.
+        </p>
+      </div>
+      <a href="https://www.google.com/maps?cid=8822460459070116005" target="_blank" rel="noopener" class="btn-outline-light shrink-0 self-start lg:self-end" style="padding: 0.75rem 1.25rem; font-size: 0.75rem;">
+        See All on Google
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 lg:gap-3">
+      <a href="brand_assets/photos/002_2025-12-15.webp" class="img-treat col-span-2 row-span-2 aspect-[4/3] rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/002_2025-12-15.webp" alt="Curved cedar shake eyebrow eave mid-installation" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/020_2025-12-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/020_2025-12-15.webp" alt="Cedar shake roof detail" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/040_2025-12-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/040_2025-12-15.webp" alt="Cedar roof installation in progress" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/080_2025-12-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/080_2025-12-15.webp" alt="Roofing crew at work" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/120_2025-12-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/120_2025-12-15.webp" alt="Cedar shake roof close-up" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/142_2024-04-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/142_2024-04-15.webp" alt="Cedar roof project" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/160_2024-02-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/160_2024-02-15.webp" alt="Roof during repair work" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/200_2023-09-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/200_2023-09-15.webp" alt="Roofing project on a CT residential home" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+      <a href="brand_assets/photos/220_2023-07-15.webp" class="img-treat aspect-square rounded-sm overflow-hidden">
+        <img src="brand_assets/photos/220_2023-07-15.webp" alt="Aerial view of a cedar shake roof" class="w-full h-full object-cover" loading="lazy" />
+      </a>
+    </div>
+
+    <p class="mt-8 text-[13px] text-cream-100/45">
+      <span class="num text-copper-400">238</span> photos in our recent-jobs archive.
+    </p>
+  </div>
+</section>
+
+<!-- SERVICE AREA — dark, town tiles, contact info -->
+<section id="service-area" class="bg-ink-700 py-24 lg:py-32 border-t border-cream-100/8">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+      <div class="lg:col-span-5">
+        <div class="flex items-center gap-3 mb-5">
+          <span class="rule-copper"></span>
+          <span class="label-eyebrow text-copper-400">Where We Work</span>
+        </div>
+        <h2 class="h-display text-cream-100 text-[44px] lg:text-[64px] mb-7">
+          Bridgeport &amp; Fairfield County.
+        </h2>
+        <p class="text-cream-100/70 text-[17px] leading-[1.65] mb-8">
+          We're based in Bridgeport and we work across the county. If your town's listed, we'll come look at your roof.
+        </p>
+
+        <div class="flex flex-col gap-4">
+          <a href="tel:+12035510505" class="inline-flex items-center gap-3 self-start">
+            <span class="grid place-items-center w-10 h-10 rounded-sm bg-copper-500 text-ink-800">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            </span>
+            <span class="phone-display text-cream-100 text-[20px] hover:text-copper-400 transition-colors duration-200">(203) 551-0505</span>
+          </a>
+          <address class="not-italic flex items-start gap-3 text-cream-100/70 text-[14px] leading-[1.6]">
+            <svg class="mt-1 flex-shrink-0 text-copper-400" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>592 Ogden St<br />Bridgeport, CT 06608</span>
+          </address>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <ul class="grid grid-cols-2 sm:grid-cols-4 gap-2 lg:gap-3">
+          <li><div class="bg-ink-600 border border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm">
+            <div class="text-[15px] font-bold mb-1">Bridgeport</div>
+            <div class="label-eyebrow text-copper-400">Home Base</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Fairfield</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Stratford</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Trumbull</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Easton</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Monroe</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Shelton</div>
+          </div></li>
+          <li><div class="bg-ink-600 border border-cream-100/8 hover:border-copper-500/40 px-4 py-5 text-cream-100 rounded-sm transition-colors duration-200">
+            <div class="text-[15px] font-bold">Milford</div>
+          </div></li>
+        </ul>
+        <p class="mt-6 text-[14px] text-cream-100/55">
+          Don't see your town? Call us — we cover most of Fairfield County and we'll tell you straight if you're outside our area.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ — CREAM punctuation -->
+<section id="faq" class="bg-cream-100 text-ink-600 py-24 lg:py-32">
+  <div class="max-w-[920px] mx-auto px-5 lg:px-10">
+
+    <div class="mb-14 lg:mb-16">
+      <div class="flex items-center gap-3 mb-5">
+        <span class="rule-copper"></span>
+        <span class="label-eyebrow text-copper-500">Common Questions</span>
+      </div>
+      <h2 class="h-display text-ink-600 text-[44px] lg:text-[68px] mb-3">
+        Things people actually ask.
+      </h2>
+    </div>
+
+    <div class="space-y-2">
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">Why is cedar more expensive than asphalt?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Cedar costs more per shingle and takes a lot more skill to install. But it lasts two to three times as long, looks better with every passing year, and adds real resale value that asphalt simply doesn't. If you plan to be in your house for a while, the math usually works in cedar's favor.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">Do you warranty your work?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Yes — every job is backed by our workmanship guarantee. Cedar shakes carry the manufacturer's warranty, and copper is essentially permanent (50–75 years). If anything we installed isn't holding up, Gerson comes back and makes it right. We'll spell out the specifics in your written quote.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">How long does a cedar roof actually last?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Properly installed and maintained, a cedar shake roof lasts 30 years or more — we have customers whose roofs we did 20+ years ago and they're still going strong. The "maintained" part matters: cedar lasts when it's kept clean and free of moss. Most "old" cedar roofs we see just need maintenance, not replacement.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">Why use copper flashing?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Copper is the gold standard for flashing because it lasts 50 to 75 years and develops a beautiful patina over time. We solder our copper joints by hand for fully watertight seals. It costs more up front than aluminum or step flashing, but you'll never touch it again.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">How fast can you start?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Most full replacements start within 1 to 3 weeks of the signed estimate. Repairs are usually in the same week. Storm damage we triage with a same-day callback — we'll come out, tarp anything urgent, and schedule the real fix.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">Are you licensed and insured?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          Yes — Connecticut Home Improvement Contractor license, plus full liability and workers' comp coverage. We can email proof before we start a job. Ask Gerson when you call and he'll send the certificate the same day.
+        </div></div></div>
+      </details>
+
+      <details class="faq group border-b border-ink-600/10">
+        <summary class="flex items-center justify-between gap-6 py-6 lg:py-7 hover:text-copper-500 transition-colors duration-200">
+          <h3 class="h-display-sm text-ink-600 group-hover:text-copper-500 text-[20px] lg:text-[24px] transition-colors duration-200">Do you really not subcontract anything?</h3>
+          <span class="faq-icon flex-shrink-0 grid place-items-center w-9 h-9 rounded-sm bg-ink-600 text-cream-100 transition-transform duration-300" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </span>
+        </summary>
+        <div class="faq-body"><div><div class="pb-7 text-ink-400 text-[15.5px] leading-[1.7] max-w-[760px]">
+          That's correct. The same crew that estimates your job is the crew laying every shake and soldering every copper joint. No day-labor pickup, no rotating subs, no "the other team will handle that part." It's a small operation on purpose.
+          <br /><br />
+          <span class="text-ink-600 font-semibold">Still wondering?</span> Call Gerson at <a href="tel:+12035510505" class="text-copper-500 hover:text-copper-600 underline-offset-2 hover:underline transition-colors duration-200">(203) 551-0505</a> or <a href="#estimate-form" class="text-copper-500 hover:text-copper-600 underline-offset-2 hover:underline transition-colors duration-200">send your details above</a>.
+        </div></div></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING CTA — dark, phone-focused (form lives in hero) -->
+<section id="closing-cta" class="bg-ink-800 py-24 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-0 -z-0 opacity-[0.10]">
+    <img src="brand_assets/photos/040_2025-12-15.webp" alt="" class="w-full h-full object-cover" aria-hidden="true" />
+    <div class="absolute inset-0 bg-gradient-to-t from-ink-800 via-ink-800/60 to-ink-800/40"></div>
+  </div>
+  <div class="relative max-w-[1080px] mx-auto px-5 lg:px-10 text-center">
+
+    <div class="flex items-center justify-center gap-3 mb-7">
+      <span class="rule-copper"></span>
+      <span class="label-eyebrow text-copper-400">Ready When You Are</span>
+      <span class="rule-copper"></span>
+    </div>
+
+    <h2 class="h-display text-cream-100 text-[48px] sm:text-[64px] lg:text-[88px] mb-8 leading-[1.0]">
+      Pick up the phone.<br />
+      <span class="text-copper-400">We'll come look.</span>
+    </h2>
+
+    <p class="text-cream-100/80 text-[17px] lg:text-[19px] leading-[1.6] max-w-[620px] mx-auto mb-12">
+      Same-day callback on storm work. Free estimates on everything else. No call centers, no salesmen — just Gerson and the crew.
+    </p>
+
+    <a href="tel:+12035510505" class="inline-flex items-center gap-4 group mb-10">
+      <span class="grid place-items-center w-16 h-16 rounded-sm bg-copper-500 text-ink-800 group-hover:bg-copper-400 transition-colors duration-200">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      </span>
+      <span class="phone-display text-cream-100 text-[32px] sm:text-[44px] lg:text-[56px] group-hover:text-copper-400 transition-colors duration-200">(203) 551-0505</span>
+    </a>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-x-8 gap-y-3 text-[14px] text-cream-100/65 mb-10">
+      <div class="flex items-center gap-2">
+        <svg class="text-copper-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Open 24 hours · 7 days</span>
+      </div>
+      <span class="hidden sm:block w-px h-4 bg-cream-100/15"></span>
+      <div class="flex items-center gap-2">
+        <svg class="text-copper-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>592 Ogden St, Bridgeport, CT 06608</span>
+      </div>
+    </div>
+
+    <div class="pt-8 border-t border-cream-100/10 max-w-[400px] mx-auto">
+      <p class="text-[13.5px] text-cream-100/55 mb-3">Prefer to send details first?</p>
+      <a href="#estimate-form" class="btn-outline-light" style="padding: 0.75rem 1.5rem; font-size: 0.8125rem;">
+        Send My Roof Details
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER — dark with confident mat -->
+<footer class="no-print bg-ink-900 text-cream-100/75 pt-20 pb-8 border-t border-cream-100/8">
+  <div class="max-w-[1320px] mx-auto px-5 lg:px-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-14 pb-14 border-b border-cream-100/10">
+      <div class="lg:col-span-2">
+        <div class="flex items-center gap-3 mb-6">
+          <img src="brand_assets/Cedar-Copper-Logo-Transparent.png" alt="" class="h-12 w-auto bg-cream-100 rounded-sm p-1.5" />
+          <span class="h-display-sm text-cream-100 text-[22px]" style="font-weight:600">Cedar &amp; Copper</span>
+        </div>
+        <p class="text-[14px] leading-[1.7] max-w-[420px] mb-7">
+          Family-run cedar roofers and copper specialists in Bridgeport, Connecticut. Serving Fairfield County — every nail in-house.
+        </p>
+        <a href="tel:+12035510505" class="inline-flex items-center gap-2.5 phone-display text-cream-100 text-[20px] hover:text-copper-400 transition-colors duration-200">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+          (203) 551-0505
+        </a>
+      </div>
+
+      <div>
+        <h3 class="label-eyebrow text-copper-400 mb-5">Visit</h3>
+        <address class="not-italic text-[14px] leading-[1.7]">
+          592 Ogden St<br />
+          Bridgeport, CT 06608
+        </address>
+        <p class="mt-5 text-[14px] leading-[1.7]">
+          <span class="text-cream-100/50">Hours:</span><br />
+          Open 24 hours · 7 days
+        </p>
+      </div>
+
+      <div>
+        <h3 class="label-eyebrow text-copper-400 mb-5">Site</h3>
+        <ul class="space-y-2.5 text-[14px]">
+          <li><a href="#services" class="hover:text-copper-400 transition-colors duration-200">Services</a></li>
+          <li><a href="#about" class="hover:text-copper-400 transition-colors duration-200">About Gerson</a></li>
+          <li><a href="#work" class="hover:text-copper-400 transition-colors duration-200">Recent work</a></li>
+          <li><a href="#reviews" class="hover:text-copper-400 transition-colors duration-200">Reviews</a></li>
+          <li><a href="#service-area" class="hover:text-copper-400 transition-colors duration-200">Service area</a></li>
+          <li><a href="#faq" class="hover:text-copper-400 transition-colors duration-200">FAQ</a></li>
+          <li><a href="#estimate-form" class="hover:text-copper-400 transition-colors duration-200">Free estimate</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer mat — confident tagline like Pueblo's "QUALITY WORK. DONE RIGHT." -->
+    <div class="mb-8">
+      <h3 class="h-display text-cream-100/95 text-[36px] sm:text-[52px] lg:text-[80px]">
+        Cedar laid by hand.<br class="hidden sm:block" />
+        Copper soldered by hand.<br class="hidden sm:block" />
+        <span class="text-copper-400">Always.</span>
+      </h3>
+    </div>
+
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-8 border-t border-cream-100/10 text-[12.5px] text-cream-100/50">
+      <div>© <span class="num">2026</span> Cedar &amp; Copper · Bridgeport, CT · Licensed &amp; insured</div>
+      <div class="label-eyebrow text-cream-100/40">Family-Run · In-House Crew · No Subs</div>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY MOBILE CTA -->
+<div class="no-print lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-ink-900 border-t border-copper-500/30 px-3 py-3" role="region" aria-label="Quick contact">
+  <div class="flex items-center gap-2.5">
+    <a href="tel:+12035510505" class="flex-1 inline-flex items-center justify-center gap-2 rounded-sm border border-cream-100/30 text-cream-100 hover:border-copper-400 hover:text-copper-400 font-bold text-[14px] py-3 uppercase tracking-wide1 transition-colors duration-200">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+      Call
+    </a>
+    <a href="#estimate-form" class="flex-[1.5] inline-flex items-center justify-center gap-2 rounded-sm bg-copper-500 hover:bg-copper-400 text-ink-800 font-bold text-[14px] py-3 uppercase tracking-wide1 transition-colors duration-200">
+      Free Estimate
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
+  </div>
+</div>
+
+<!-- Reviews carousel — manual nav, prev/next + dots, anchor (Deborah, idx 1) centered on load -->
+<script>
+(function () {
+  var viewport = document.getElementById('rev-viewport');
+  if (!viewport) return;
+
+  var cards = viewport.querySelectorAll('.rev-card');
+  var dots  = document.querySelectorAll('#rev-dots .rev-dot');
+  var prev  = document.getElementById('rev-prev');
+  var next  = document.getElementById('rev-next');
+  if (!cards.length || !prev || !next) return;
+
+  var active = 1; // Deborah Hines anchor
+  var max = cards.length - 1;
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function setActive(i, smooth) {
+    if (i < 0) i = 0;
+    if (i > max) i = max;
+    active = i;
+
+    for (var n = 0; n < cards.length; n++) {
+      cards[n].classList.toggle('is-active', n === active);
+      cards[n].setAttribute('aria-current', n === active ? 'true' : 'false');
+    }
+    for (var d = 0; d < dots.length; d++) {
+      dots[d].classList.toggle('is-active', d === active);
+      dots[d].setAttribute('aria-selected', d === active ? 'true' : 'false');
+    }
+
+    prev.disabled = (active === 0);
+    next.disabled = (active === max);
+
+    if (reduced) return; // static grid, no scrolling
+
+    var card = cards[active];
+    var target = card.offsetLeft - (viewport.clientWidth - card.clientWidth) / 2;
+    if (target < 0) target = 0;
+    var maxScroll = viewport.scrollWidth - viewport.clientWidth;
+    if (target > maxScroll) target = maxScroll;
+    viewport.scrollTo({ left: target, behavior: smooth ? 'smooth' : 'auto' });
+  }
+
+  // Detect manual scroll (drag, swipe) and update active
+  var scrollTimer = null;
+  viewport.addEventListener('scroll', function () {
+    if (reduced) return;
+    if (scrollTimer) clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(function () {
+      var center = viewport.scrollLeft + viewport.clientWidth / 2;
+      var bestIdx = 0;
+      var bestDist = Infinity;
+      for (var n = 0; n < cards.length; n++) {
+        var cardCenter = cards[n].offsetLeft + cards[n].clientWidth / 2;
+        var dist = Math.abs(cardCenter - center);
+        if (dist < bestDist) { bestDist = dist; bestIdx = n; }
+      }
+      if (bestIdx !== active) {
+        active = bestIdx;
+        for (var n = 0; n < cards.length; n++) cards[n].classList.toggle('is-active', n === active);
+        for (var d = 0; d < dots.length; d++) dots[d].classList.toggle('is-active', d === active);
+        prev.disabled = (active === 0);
+        next.disabled = (active === max);
+      }
+    }, 90);
+  }, { passive: true });
+
+  prev.addEventListener('click', function () { setActive(active - 1, true); });
+  next.addEventListener('click', function () { setActive(active + 1, true); });
+  for (var d = 0; d < dots.length; d++) {
+    (function (idx) {
+      dots[idx].addEventListener('click', function () { setActive(idx, true); });
+    })(d);
+  }
+
+  // Init: place Deborah in the center on first paint, no scroll animation
+  // Wait one frame so layout is settled
+  requestAnimationFrame(function () {
+    setActive(1, false);
+  });
+})();
+</script>
+
+</body>
+</html>

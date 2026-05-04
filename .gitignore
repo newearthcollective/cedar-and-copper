@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Local tooling caches
+.playwright-mcp/
+node_modules/
+
+# In-progress / disposable
+temporary screenshots/
+*.log
+
+# Excluded from public repo (contain other-client or client-private data)
+master-learnings.md
+reference_images/
